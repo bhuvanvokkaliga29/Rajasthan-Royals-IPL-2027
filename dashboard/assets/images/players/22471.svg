@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Radiant Gradients -->
+    <radialGradient id="bgGlow_22471" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#EA1A85" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#004BA0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0.95"/>
+    </radialGradient>
+    
+    <linearGradient id="jerseyGrad_22471" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA1A85"/>
+      <stop offset="55%" stop-color="#EA1A85"/>
+      <stop offset="70%" stop-color="#004BA0"/>
+      <stop offset="100%" stop-color="#002B66"/>
+    </linearGradient>
+
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+
+    <!-- Drop Shadow Filter for 3D Cartoon Pop -->
+    <filter id="cartoonShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Stadium Background -->
+  <rect width="400" height="400" fill="#030712"/>
+  <rect width="400" height="400" fill="url(#bgGlow_22471)"/>
+
+  <!-- Geometric Speed Hatching (Monad / Editorial Punctuation) -->
+  <g opacity="0.15" stroke="#FFFFFF" stroke-width="1.5">
+    <line x1="30" y1="20" x2="370" y2="20"/>
+    <line x1="20" y1="60" x2="380" y2="60"/>
+    <line x1="20" y1="340" x2="380" y2="340"/>
+    <circle cx="200" cy="200" r="160" fill="none" stroke-dasharray="6,10"/>
+    <circle cx="200" cy="200" r="185" fill="none" stroke-dasharray="2,8"/>
+  </g>
+
+  <!-- Giant Watermarked Rank Number in Background -->
+  <text x="200" y="270" font-family="'Impact', 'Arial Black', sans-serif" font-size="210" font-weight="900" fill="#FFFFFF" opacity="0.04" text-anchor="middle">#06</text>
+
+  <!-- MAIN CARTOON CHARACTER GROUP -->
+  <g filter="url(#cartoonShadow)">
+    
+    <!-- Cartoon Body / Jersey Torso -->
+    <!-- Shoulders & Upper Chest -->
+    <path d="M 80 400 L 95 315 C 105 275, 140 252, 175 248 L 225 248 C 260 252, 295 275, 305 315 L 320 400 Z" fill="url(#jerseyGrad_22471)" stroke="#020617" stroke-width="4"/>
+    
+    <!-- Royal Blue Collar with Gold Trim -->
+    <path d="M 160 248 L 200 292 L 240 248 Z" fill="#003580" stroke="url(#goldTrim)" stroke-width="3"/>
+    
+    <!-- Rajasthan Royals Chest Logo -->
+    <g transform="translate(142, 310) scale(0.65)">
+      <!-- Mini Crest Shield -->
+      <path d="M 30 10 L 60 10 Q 75 40 45 75 Q 15 40 30 10 Z" fill="#EA1A85" stroke="#D4AF37" stroke-width="2"/>
+      <polygon points="40,25 43,18 45,23 47,18 50,25" fill="#D4AF37"/>
+      <text x="45" y="44" font-family="'Impact', sans-serif" font-size="14" font-weight="900" fill="#FFFFFF" text-anchor="middle">RR</text>
+    </g>
+
+    <!-- Jersey Number on Right Chest / Sleeve -->
+    <text x="250" y="340" font-family="'Impact', 'Arial Black', sans-serif" font-size="28" font-weight="900" fill="#FFFFFF" opacity="0.9">19</text>
+
+    <!-- Cartoon Neck -->
+    <path d="M 175 220 L 175 255 L 225 255 L 225 220 Z" fill="#F7D6BD" stroke="#020617" stroke-width="3"/>
+    <!-- Neck shadow -->
+    <path d="M 175 220 Q 200 236 225 220 L 225 230 Q 200 246 175 230 Z" fill="#000000" opacity="0.2"/>
+
+    <!-- Cartoon Face Base -->
+    <path d="M 145 150 C 140 215, 160 242, 200 242 C 240 242, 260 215, 255 150 C 255 110, 145 110, 145 150 Z" fill="#F7D6BD" stroke="#020617" stroke-width="4"/>
+
+    <!-- Ears -->
+    <circle cx="138" cy="170" r="12" fill="#F7D6BD" stroke="#020617" stroke-width="3"/>
+    <circle cx="262" cy="170" r="12" fill="#F7D6BD" stroke="#020617" stroke-width="3"/>
+    <path d="M 137 166 Q 142 170 137 174" fill="none" stroke="#A16207" stroke-width="2"/>
+    <path d="M 263 166 Q 258 170 263 174" fill="none" stroke="#A16207" stroke-width="2"/>
+
+    <!-- Determined Cartoon Eyes -->
+    <ellipse cx="174" cy="165" rx="10" ry="12" fill="#FFFFFF" stroke="#020617" stroke-width="3"/>
+    <ellipse cx="226" cy="165" rx="10" ry="12" fill="#FFFFFF" stroke="#020617" stroke-width="3"/>
+    <!-- Iris & Intense Glint -->
+    <circle cx="176" cy="166" r="6" fill="#1E293B"/>
+    <circle cx="228" cy="166" r="6" fill="#1E293B"/>
+    <circle cx="178" cy="163" r="2.5" fill="#FFFFFF"/>
+    <circle cx="230" cy="163" r="2.5" fill="#FFFFFF"/>
+
+    <!-- Fierce Angled Eyebrows -->
+    <path d="M 160 152 Q 175 146 190 155" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 240 152 Q 225 146 210 155" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Cartoon Nose -->
+    <path d="M 200 166 L 195 186 L 205 186" fill="none" stroke="#9A3412" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Confident Competitive Mouth -->
+    <path d="M 180 204 Q 200 216 220 204" fill="none" stroke="#020617" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Beard / Facial Hair layer -->
+    
+
+    <!-- Glasses if applicable -->
+    
+
+    <!-- Headgear / Helmet / Cap / Hair -->
+    
+            <!-- Rajasthan Royals Bowler Cap -->
+            <path d="M 136 138 C 132 94, 268 94, 264 138 Z" fill="#EA1A85" stroke="#003580" stroke-width="3"/>
+            <path d="M 124 138 Q 200 126 276 138 L 286 144 Q 200 130 114 144 Z" fill="#004BA0"/>
+            <!-- Gold Crown Emblem on Cap -->
+            <polygon points="194,122 197,114 200,120 203,114 206,122" fill="#D4AF37"/>
+            
+
+    <!-- Headband if applicable -->
+    
+
+    <!-- Action Equipment (Bat / Ball) -->
+    
+        <!-- Speed Trajectory Lines -->
+        <path d="M 330 250 Q 300 170 330 110" fill="none" stroke="#EA1A85" stroke-width="4" stroke-dasharray="8,6" opacity="0.7"/>
+        <path d="M 350 240 Q 320 170 350 120" fill="none" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6,4" opacity="0.8"/>
+        <!-- Cartoon White/Red Kookaburra Cricket Ball -->
+        <g transform="translate(320, 120)">
+            <circle cx="0" cy="0" r="28" fill="#DC2626" stroke="#991B1B" stroke-width="3"/>
+            <!-- Spherical 3D shading -->
+            <circle cx="-6" cy="-6" r="20" fill="#EF4444" opacity="0.6"/>
+            <!-- White Prominent Seam -->
+            <path d="M -26 0 Q 0 -16 26 0" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+            <path d="M -26 0 Q 0 16 26 0" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+            <line x1="-15" y1="-7" x2="-15" y2="7" stroke="#FEF08A" stroke-width="2"/>
+            <line x1="-5" y1="-8" x2="-5" y2="8" stroke="#FEF08A" stroke-width="2"/>
+            <line x1="5" y1="-8" x2="5" y2="8" stroke="#FEF08A" stroke-width="2"/>
+            <line x1="15" y1="-7" x2="15" y2="7" stroke="#FEF08A" stroke-width="2"/>
+            <!-- Spin Glow -->
+            <circle cx="0" cy="0" r="32" fill="none" stroke="#FFE500" stroke-width="2" stroke-dasharray="6,6"/>
+        </g>
+        
+
+  </g>
+
+  <!-- TOP-LEFT LUXURY MONAD PILL BADGE -->
+  <g transform="translate(20, 20)">
+    <rect width="112" height="28" rx="14" fill="#020617" stroke="#EA1A85" stroke-width="2"/>
+    <circle cx="14" cy="14" r="5" fill="#EA1A85"/>
+    <text x="64" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">RANK #06</text>
+  </g>
+
+  <!-- TOP-RIGHT ROLE PILL BADGE -->
+  <g transform="translate(250, 20)">
+    <rect width="130" height="28" rx="14" fill="rgba(0, 75, 160, 0.85)" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="65" y="18" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">BOWLER</text>
+  </g>
+
+  <!-- BOTTOM PLAYER IDENTITY CARD STRIP -->
+  <g transform="translate(0, 345)">
+    <rect width="400" height="55" fill="rgba(2, 6, 23, 0.92)"/>
+    <line x1="0" y1="0" x2="400" y2="0" stroke="url(#goldTrim)" stroke-width="2"/>
+    <text x="200" y="26" font-family="'Playfair Display', 'Georgia', serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">Matthew Humphreys</text>
+    <text x="200" y="44" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#F472B6" text-anchor="middle" letter-spacing="1">TALL LEFT-ARM DART</text>
+  </g>
+</svg>

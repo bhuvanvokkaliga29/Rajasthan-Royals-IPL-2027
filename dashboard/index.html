@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajasthan Royals — SupeRR Selector Season 2 | Elite Pressure Analytics & IPL 2027 Scouting</title>
+  <meta name="description" content="Official Rajasthan Royals Pressure Performance Analytics Dashboard identifying the most reliable players under pressure for the IPL 2027 auction.">
+  
+  <!-- Monad Typography: Playfair Display + JetBrains Mono + Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       STICKY FULL-WIDTH HEADER (MONAD EDITORIAL NAV)
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-lockup">
+        <img class="brand-crest" src="assets/images/rr_crest.svg" alt="Rajasthan Royals Crest">
+        <div class="brand-text-block">
+          <span class="brand-name">RAJASTHAN ROYALS</span>
+          <span class="brand-sub">SUPERR SELECTOR 2.0 &bull; SCOUTING PLATFORM</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#overview" class="nav-link">01 Overview</a>
+        <a href="#batters" class="nav-link">02 Final Batters</a>
+        <a href="#bowlers" class="nav-link">03 Final Bowlers</a>
+        <a href="#analytics" class="nav-link">04 Advanced Analytics</a>
+        <a href="#methodology" class="nav-link">05 Methodology</a>
+        <a href="#compare" class="nav-link">06 Compare</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="status-pill-badge">
+          <span class="pulse-dot"></span>
+          <span>LOCKED FOR SUBMISSION</span>
+        </div>
+        <a href="#analytics" class="btn-pill-pink" style="padding: 10px 22px; font-size: 0.75rem;">Explore Data</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       CINEMATIC HERO SECTION (100% FLUID FIT + ATMOSPHERIC COLOR HALOS)
+       ======================================================================== -->
+  <section id="hero" class="hero-section">
+    <!-- Monad Atmospheric Diffuse Gradients (RR Pink & Royal Blue) -->
+    <div class="hero-glow-pink"></div>
+    <div class="hero-glow-blue"></div>
+
+    <div class="hero-bg-media">
+      <img src="assets/images/hero/stadium_hero.jpg" alt="Floodlit Cricket Arena">
+    </div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">PERFORMANCE ANALYTICS & IPL 2027 AUCTION SCOUTING</span>
+      
+      <h1 class="hero-headline">
+        IDENTIFYING THE MOST RELIABLE <br>
+        <span class="highlight-pink">PLAYERS UNDER PRESSURE</span>
+      </h1>
+      
+      <p class="hero-narrative">
+        An advanced cricket data science intelligence platform evaluating player composure and execution at high-leverage inflection points. Derived from 200,961 historical delivery-level records across IPL, T20Is, and elite global franchise leagues (2022–2026), fortified with 1,000 match-clustered bootstrap resamples.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#batters" class="btn-pill-pink">View Top 10 Batters &rarr;</a>
+        <a href="#bowlers" class="btn-pill-blue">View Top 10 Bowlers &rarr;</a>
+        <a href="#methodology" class="btn-pill-ghost">Methodology Architecture &rarr;</a>
+      </div>
+
+      <!-- Full-Width Fluid KPI Ticker -->
+      <div class="hero-ticker-bar">
+        <div class="ticker-card">
+          <div class="ticker-value pink">20</div>
+          <div class="ticker-label">Final Confirmed Selections</div>
+        </div>
+        <div class="ticker-card">
+          <div class="ticker-value">10</div>
+          <div class="ticker-label">Elite Pressure Batters</div>
+        </div>
+        <div class="ticker-card">
+          <div class="ticker-value blue">10</div>
+          <div class="ticker-label">Elite Pressure Bowlers</div>
+        </div>
+        <div class="ticker-card">
+          <div class="ticker-value pink">100%</div>
+          <div class="ticker-label">Locked For Submission</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       EXECUTIVE AUDIT OVERVIEW (DARK SECTION)
+       ======================================================================== -->
+  <section id="overview" style="padding: 90px 0; background: var(--surface-dark-elevated); border-bottom: 1px solid var(--border-dark); width: 100%;">
+    <div class="container">
+      <span class="eyebrow">FORENSIC DATA AUDIT & DATASET INTEGRITY</span>
+      <h2 class="section-title" style="color: #FFFFFF;">EXECUTIVE AUDIT SUMMARY</h2>
+      <p class="section-desc">
+        Every metric on this platform is calculated directly from 200,999 raw delivery records. Exactly 38 Super Over tiebreaker deliveries were cleanly excised to preserve pristine regulation baseline metrics.
+      </p>
+
+      <div class="hero-ticker-bar" style="border-top: none; padding-top: 0; margin-bottom: 36px;">
+        <div class="ticker-card">
+          <div class="ticker-value">867</div>
+          <div class="ticker-label">Matches Analyzed</div>
+          <p style="font-size: 0.72rem; color: var(--text-smoke); margin-top: 6px;">883 Scheduled &bull; 16 Abandoned (0 balls)</p>
+        </div>
+        <div class="ticker-card">
+          <div class="ticker-value pink">200,961</div>
+          <div class="ticker-label">Regulation Balls</div>
+          <p style="font-size: 0.72rem; color: var(--text-smoke); margin-top: 6px;">Excludes exactly 38 Super Over balls</p>
+        </div>
+        <div class="ticker-card">
+          <div class="ticker-value blue">93,775</div>
+          <div class="ticker-label">Pressure Deliveries</div>
+          <p style="font-size: 0.72rem; color: var(--text-smoke); margin-top: 6px;">46.7% High-Leverage Inflection Share</p>
+        </div>
+        <div class="ticker-card">
+          <div class="ticker-value">958</div>
+          <div class="ticker-label">Unique Players</div>
+          <p style="font-size: 0.72rem; color: var(--text-smoke); margin-top: 6px;">381 IPL &bull; 709 T20I &bull; 172 Domestic</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CONFIRMED TOP 10 BATTERS (MONAD LIGHT PARCHMENT SECTION)
+       ======================================================================== -->
+  <section id="batters" class="light-section">
+    <div class="container">
+      <span class="eyebrow">CONFIRMED SELECTION &bull; LOCKED FOR SUBMISSION</span>
+      <h2 class="section-title">FINAL TOP 10 BATTERS</h2>
+      <p class="section-desc">
+        The official, confirmed 10 best-performing batters under pressure in exact competition submission order. Evaluated on strike-rate acceleration, boundary frequency, dismissal control, and match-level composure.
+      </p>
+
+      <!-- Monad Pill Controls Bar -->
+      <div class="controls-bar">
+        <div class="search-pill-box">
+          <span class="search-icon-svg">&#128269;</span>
+          <input type="text" id="batter-search" placeholder="Search batter by name or role...">
+        </div>
+        <div class="view-toggles-pill" data-target="batters">
+          <button class="toggle-pill-btn active" data-view="grid">Card Grid</button>
+          <button class="toggle-pill-btn" data-view="table">Technical Table</button>
+        </div>
+      </div>
+
+      <!-- Card Grid Container (Cartoon Avatars & Monad Styling) -->
+      <div id="batters-grid" class="roster-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <!-- Technical Table View Container -->
+      <div id="batters-table-wrap" class="table-view-container">
+        <table class="technical-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Player Name</th>
+              <th>Role</th>
+              <th>Press SR</th>
+              <th>Base SR</th>
+              <th>&Delta;SR</th>
+              <th>Press Avg</th>
+              <th>Boundary %</th>
+              <th>Dot %</th>
+              <th>Press Balls</th>
+              <th>Matches</th>
+              <th>Consistency</th>
+            </tr>
+          </thead>
+          <tbody id="batters-table-body">
+            <!-- Rendered dynamically by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CONFIRMED TOP 10 BOWLERS (MONAD BLUSH ACCENT SECTION)
+       ======================================================================== -->
+  <section id="bowlers" class="light-section blush-bg">
+    <div class="container">
+      <span class="eyebrow">CONFIRMED SELECTION &bull; LOCKED FOR SUBMISSION</span>
+      <h2 class="section-title">FINAL TOP 10 BOWLERS</h2>
+      <p class="section-desc">
+        The official, confirmed 10 best-performing bowlers under pressure in exact competition submission order. Evaluated on economy rate containment, wicket-taking strike rate, boundary suppression, and dot-ball choking ability.
+      </p>
+
+      <!-- Monad Pill Controls Bar -->
+      <div class="controls-bar">
+        <div class="search-pill-box">
+          <span class="search-icon-svg">&#128269;</span>
+          <input type="text" id="bowler-search" placeholder="Search bowler by name or discipline...">
+        </div>
+        <div class="view-toggles-pill" data-target="bowlers">
+          <button class="toggle-pill-btn active" data-view="grid">Card Grid</button>
+          <button class="toggle-pill-btn" data-view="table">Technical Table</button>
+        </div>
+      </div>
+
+      <!-- Card Grid Container (Cartoon Avatars & Monad Styling) -->
+      <div id="bowlers-grid" class="roster-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <!-- Technical Table View Container -->
+      <div id="bowlers-table-wrap" class="table-view-container">
+        <table class="technical-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Bowler Name</th>
+              <th>Discipline</th>
+              <th>Press Econ</th>
+              <th>Base Econ</th>
+              <th>&Delta;Econ</th>
+              <th>Wkts/100b</th>
+              <th>Dot %</th>
+              <th>Bnd % Conceded</th>
+              <th>Legal Balls</th>
+              <th>Matches</th>
+              <th>Consistency</th>
+            </tr>
+          </thead>
+          <tbody id="bowlers-table-body">
+            <!-- Rendered dynamically by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       ADVANCED DATA SCIENCE SUITE & INFLECTION MODELS (DARK SECTION)
+       ======================================================================== -->
+  <section id="analytics" class="analytics-section">
+    <div class="container">
+      <span class="eyebrow">DATA SCIENCE SUITE & PREDICTIVE INFLECTION MODELS</span>
+      <h2 class="section-title" style="color: #FFFFFF;">ADVANCED ANALYTICS & INFLECTION MATRIX</h2>
+      <p class="section-desc">
+        Interactive visual exploration of our finalized 20 players. Compare pressure performance against baseline conditions, assess boundary frequencies, and analyze economy suppression curves.
+      </p>
+
+      <div class="charts-grid">
+        <!-- Chart 1: Batting SR vs Baseline -->
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3 class="chart-title">Batting: Pressure SR vs Baseline SR</h3>
+            <span class="status-pill-badge" style="font-size: 0.65rem; padding: 4px 10px;">Surge Delta</span>
+          </div>
+          <div class="chart-canvas-wrapper">
+            <canvas id="chartBattingSR"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 2: Bowling Economy vs Baseline -->
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3 class="chart-title">Bowling: Pressure Economy vs Baseline</h3>
+            <span class="status-pill-badge" style="font-size: 0.65rem; padding: 4px 10px; color: #38BDF8; border-color: #38BDF8;">Runs Saved / Over</span>
+          </div>
+          <div class="chart-canvas-wrapper">
+            <canvas id="chartBowlingEcon"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 3: Boundary % vs Dot % Scatter (Batters) -->
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3 class="chart-title">Batting: Boundary Frequency vs Dot Ball Control</h3>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-smoke);">Bubble = Balls Faced</span>
+          </div>
+          <div class="chart-canvas-wrapper">
+            <canvas id="chartBattingMatrix"></canvas>
+          </div>
+        </div>
+
+        <!-- Chart 4: Wickets / 100b vs Dot % Scatter (Bowlers) -->
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3 class="chart-title">Bowling: Wicket Rate vs Dot Ball Choke</h3>
+            <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-smoke);">Bubble = Legal Balls</span>
+          </div>
+          <div class="chart-canvas-wrapper">
+            <canvas id="chartBowlingMatrix"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- HEAD-TO-HEAD COMPARISON STUDIO -->
+      <div id="compare" class="compare-studio">
+        <span class="eyebrow">HEAD-TO-HEAD CONTENDER MATCHUP</span>
+        <h3 class="section-title" style="font-size: 1.8rem; margin-bottom: 24px; color: #FFFFFF;">COMPARISON STUDIO</h3>
+        
+        <div class="compare-selectors">
+          <div class="player-select-wrap">
+            <label for="compare-p1-select">Primary Contender</label>
+            <select id="compare-p1-select" class="styled-select"></select>
+          </div>
+          <div class="vs-badge">VS</div>
+          <div class="player-select-wrap">
+            <label for="compare-p2-select">Comparison Contender</label>
+            <select id="compare-p2-select" class="styled-select"></select>
+          </div>
+        </div>
+
+        <!-- Dynamic Compare Result Viewport -->
+        <div id="compare-results" class="compare-viewport">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       METHODOLOGY & DECISION JOURNEY (LIGHT SECTION)
+       ======================================================================== -->
+  <section id="methodology" class="methodology-section">
+    <div class="container">
+      <span class="eyebrow">ANALYTICAL RIGOR & CONSENSUS PROCESS</span>
+      <h2 class="section-title">THE SELECTION METHODOLOGY</h2>
+      <p class="section-desc">
+        How our multidisciplinary two-stage evaluation reconciled independent models to lock the final 20-player roster for Rajasthan Royals.
+      </p>
+
+      <!-- 4-Stage Decision Timeline -->
+      <div class="journey-timeline">
+        <div class="journey-step">
+          <div class="journey-num">01</div>
+          <h4 class="journey-title">Initial Exploration</h4>
+          <p class="journey-desc">
+            Raw delivery dataset provided to ChatGPT for independent study, structural feature extraction, and preliminary pressure ranking development.
+          </p>
+        </div>
+        <div class="journey-step">
+          <div class="journey-num">02</div>
+          <h4 class="journey-title">Antigravity Audit</h4>
+          <p class="journey-desc">
+            Independent forensic audit in Antigravity: Super Over exclusions (38 balls), causal pre-delivery states, and 1,000 match-clustered bootstrap resamples.
+          </p>
+        </div>
+        <div class="journey-step">
+          <div class="journey-num">03</div>
+          <h4 class="journey-title">Cross-Agent Review</h4>
+          <p class="journey-desc">
+            Antigravity findings brought back to ChatGPT for comparative review, difference reconciliation, and assessment of international vs IPL conditions.
+          </p>
+        </div>
+        <div class="journey-step locked">
+          <div class="journey-num" style="color: var(--rr-pink);">04</div>
+          <h4 class="journey-title" style="color: var(--rr-pink);">Final Decision Locked</h4>
+          <p class="journey-desc">
+            Comprehensive discussion and consensus between User and ChatGPT, confirming the exact 10 batters and 10 bowlers for official submission.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tri-Factor Pressure Engine -->
+      <h3 class="section-title" style="font-size: 1.6rem; margin-bottom: 24px;">TRI-FACTOR PRESSURE ENGINE</h3>
+      <div class="engine-grid">
+        <div class="engine-card">
+          <div class="engine-name">01 &bull; Death Phase</div>
+          <p class="engine-desc">
+            Overs 16–20 (final 25% in shortened matches). Evaluates bowler yorker execution and batter finishing under severe ball-budget constraints (44,287 deliveries).
+          </p>
+        </div>
+        <div class="engine-card">
+          <div class="engine-name">02 &bull; Chase Leverage</div>
+          <p class="engine-desc">
+            Innings 2 deliveries where pre-delivery Required Run Rate &ge; 9.00 with target unachieved. Captures pacing under steep scoreboard pressure (54,253 deliveries).
+          </p>
+        </div>
+        <div class="engine-card">
+          <div class="engine-name">03 &bull; Collapse Recovery</div>
+          <p class="engine-desc">
+            Deliveries occurring with &ge; 5 wickets already fallen. Isolates middle-order anchors and crisis stabilizers capable of batting with the tail (41,649 deliveries).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+            <img src="assets/images/rr_crest.svg" alt="RR Crest" style="width: 36px; height: 40px;">
+            <span style="font-family: var(--font-editorial); font-size: 1.2rem; color: #FFFFFF;">RAJASTHAN ROYALS</span>
+          </div>
+          <p style="line-height: 1.6; max-width: 450px;">
+            SupeRR Selector Season 2 — Round 1 Challenge Platform. Built for the Rajasthan Royals Performance Analytics & Auction Strategy Consortium.
+          </p>
+        </div>
+
+        <div>
+          <h5 style="color: #FFFFFF; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 12px; letter-spacing: 0.1em;">Verified Artifacts</h5>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px;">
+            <li><a href="reports/Final_Analysis_Report.pdf" target="_blank" style="color: var(--text-smoke); text-decoration: none;">Final Analysis Report (PDF)</a></li>
+            <li><a href="reports/Batting_Rankings.csv" target="_blank" style="color: var(--text-smoke); text-decoration: none;">Batting Rankings (CSV)</a></li>
+            <li><a href="reports/Bowling_Rankings.csv" target="_blank" style="color: var(--text-smoke); text-decoration: none;">Bowling Rankings (CSV)</a></li>
+            <li><a href="reports/Sensitivity_Analysis.csv" target="_blank" style="color: var(--text-smoke); text-decoration: none;">Sensitivity & Bootstrap (CSV)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 style="color: #FFFFFF; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 12px; letter-spacing: 0.1em;">Submission Status</h5>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px;">
+            <li><span style="color: var(--rr-pink); font-weight: 700;">Status:</span> Locked for Unstop</li>
+            <li><span style="color: var(--text-white); font-weight: 700;">Batters:</span> 10 Finalists</li>
+            <li><span style="color: var(--text-white); font-weight: 700;">Bowlers:</span> 10 Finalists</li>
+            <li><span style="color: var(--gold); font-weight: 700;">IPL Season:</span> 2027 Mega-Auction</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Rajasthan Royals. Proprietary & Confidential Analytical Intelligence.</div>
+        <div style="font-size: 0.7rem; color: var(--text-dim);">BUILD: SUPERR-V2.2-PRODUCTION &bull; MONAD EDITORIAL THEME</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       INDIVIDUAL PLAYER SCOUTING DOSSIER MODAL
+       ======================================================================== -->
+  <div id="dossier-modal-overlay" class="modal-overlay">
+    <div class="dossier-modal">
+      <button id="modal-close-btn" class="modal-close-btn" aria-label="Close Dossier">&times;</button>
+      
+      <div class="dossier-header">
+        <div class="dossier-avatar-wrap">
+          <img id="dossier-img" src="" alt="Player Cartoon Portrait">
+        </div>
+        <div>
+          <div id="dossier-rank" class="card-rank-tag" style="position: static; display: inline-block; margin-bottom: 8px;">RANK #01</div>
+          <h2 id="dossier-name" class="dossier-name">PLAYER NAME</h2>
+          <div id="dossier-role" class="dossier-role">ROLE CLASSIFICATION</div>
+        </div>
+      </div>
+
+      <div class="dossier-body">
+        <div id="dossier-stats" class="dossier-stats-grid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="dossier-narrative">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/chart.min.js"></script>
+  <script src="assets/js/dashboard_data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

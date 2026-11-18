@@ -1,0 +1,167 @@
+{
+  "project": "SupeRR Selector Season 2 - Rajasthan Royals IPL 2027",
+  "status": "FINALIZED — LOCKED FOR SUBMISSION",
+  "decision_authority": "Joint Final Decision by User and ChatGPT",
+  "date_confirmed": "2026-11-18",
+  "two_stage_process": {
+    "stage_1": "Initial independent dataset analysis by ChatGPT",
+    "stage_2": "Independent empirical pressure modeling & data science audit by Antigravity",
+    "stage_3": "Cross-agent review of Antigravity report by ChatGPT",
+    "stage_4": "Final joint selection decision confirmed by User and ChatGPT"
+  },
+  "final_top_10_batters": [
+    {
+      "rank": 1,
+      "player_id": 37052,
+      "player_name": "Naman Dhir",
+      "role": "Finisher / Explosive Hitter & Utility Off-Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 2,
+      "player_id": 4703,
+      "player_name": "Rishabh Pant",
+      "role": "Wicketkeeper-Batter / Middle-Order Counter-Attacker",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 3,
+      "player_id": 20702,
+      "player_name": "Tristan Stubbs",
+      "role": "Middle-Order Finisher & Collapse Rebuilder",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 4,
+      "player_id": 4391,
+      "player_name": "Liam Livingstone",
+      "role": "Power All-Rounder & Dual-Spin Matchup Weapon",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 5,
+      "player_id": 2533,
+      "player_name": "Najibullah Zadran",
+      "role": "Middle-Order Power Hitter & Chase Accelerant",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 6,
+      "player_id": 2877,
+      "player_name": "Vijay Shankar",
+      "role": "Middle-Order Batting Anchor / Seam Utility",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 7,
+      "player_id": 2921,
+      "player_name": "Fakhar Zaman",
+      "role": "Top-Order Aggressive Southpaw",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 8,
+      "player_id": 50284,
+      "player_name": "Vaibhav Sooryavanshi",
+      "role": "High-Ceiling Emerging Prodigy / Young Talent",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 9,
+      "player_id": 4708,
+      "player_name": "Rinku Singh",
+      "role": "Elite Death-Over Finisher / Ice-in-Veins Rescuer",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 10,
+      "player_id": 2984,
+      "player_name": "Sikandar Raza",
+      "role": "Senior All-Rounder / Crisis Stabilizer & Off-Break",
+      "status": "LOCKED"
+    }
+  ],
+  "final_top_10_bowlers": [
+    {
+      "rank": 1,
+      "player_id": 2490,
+      "player_name": "Mohammad Nawaz",
+      "bowling_type": "Slow left-arm orthodox",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 2,
+      "player_id": 5979,
+      "player_name": "Abrar Ahmed",
+      "bowling_type": "Right-arm Leg-Break",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 3,
+      "player_id": 34485,
+      "player_name": "Sufiyan Muqeem",
+      "bowling_type": "Left-arm Chinaman",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 4,
+      "player_id": 781,
+      "player_name": "Sunil Narine",
+      "bowling_type": "Right-arm offbreak",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 5,
+      "player_id": 4101,
+      "player_name": "Mitchell Santner",
+      "bowling_type": "Slow left-arm orthodox",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 6,
+      "player_id": 22471,
+      "player_name": "Matthew Humphreys",
+      "bowling_type": "Slow left-arm orthodox",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 7,
+      "player_id": 2382,
+      "player_name": "Jamie Overton",
+      "bowling_type": "Right-arm Fast",
+      "pace_or_spin": "Pace",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 8,
+      "player_id": 3644,
+      "player_name": "Kuldeep Yadav",
+      "bowling_type": "Left-arm wrist spin",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 9,
+      "player_id": 4926,
+      "player_name": "Shadab Khan",
+      "bowling_type": "Right-arm Leg-Break",
+      "pace_or_spin": "Spin",
+      "status": "LOCKED"
+    },
+    {
+      "rank": 10,
+      "player_id": 6355,
+      "player_name": "Shaheen Afridi",
+      "bowling_type": "Left-arm Fast",
+      "pace_or_spin": "Pace",
+      "status": "LOCKED"
+    }
+  ]
+}
+

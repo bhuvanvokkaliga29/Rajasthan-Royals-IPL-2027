@@ -1,0 +1,31 @@
+=== DATASET INTEGRITY & QUALITY AUDIT MANIFEST ===
+
+1. SOURCE FILES & INTEGRITY HASHES
+                                                     Filename Format  Size_Bytes   Rows Columns                                         Date_Range        Primary_Key  Total_Missing_Values  Duplicate_Rows                                                           SHA256                                                                            Purpose
+                                             ball_by_ball.csv    CSV    41071837 200999      33 2022-01-23 00:00:00 UTC to 2026-11-01 16:50:46 UTC   Composite / None                766466               0 01e2b4379edfbab6a6e456d304cb3c70f554cb312ef93d9588f3f32a82cb396e Ball-by-ball delivery-level records including runs, extras, dismissals, trajectory
+                          competition_team_player_mapping.csv    CSV      462969   6413       6                                                N/A   Composite / None                     0               0 1ded4e42a933618572d6e2c3a521c3257eb1844fab4456d567d77cbb2d3bbb12                     Mapping of players to teams and competitions with player names
+                                             competitions.csv    CSV        7624    141       4                                       2022 to 2026 comp_id, comp_name                     0               0 507ceb7189f972d4e4f299ddcfc97f3c3247af1913f6291106f161fa8353fd9b                    Competition metadata including format (IPL/T20/T20I) and season
+                                                  matches.csv    CSV      123864    883      22                           2022-01-22 to 2026-11-01           match_id                  2736               0 bb100ab84b8b9a15160c1f2315cf675210131a30e779ec5079fd5403dcf56eef       Match metadata including teams, venues, toss, revised overs/targets, results
+                                           playing_eleven.csv    CSV      966287  28381       9                                                N/A   Composite / None                 26012               0 7517c73722a28d5d61c808ccf0cbed315a8780586d02e946eb9a7f5daf011c27              Match playing XI rosters, batting orders, captain/keeper/impact flags
+                                                    teams.csv    CSV        6922    353       3                                                N/A   Composite / None                     0               0 a65e5922a9b3bf49247b24fc9471782e700efb31f8dcc5042923238b87c50a5d                             Team identifier and team name mappings per competition
+Round 1 Problem Statement _ SupeRR Selector Season 2.docx.pdf    PDF      254082    N/A     N/A                                                N/A                N/A                     0               0 8f7965c616d4a64b779e770a6b2c17dde6a2d6ccbf7de12a58b04db792162489          Official Competition Problem Statement and Submission Guidelines Document
+
+2. COMPETITION COVERAGE & SCOPE
+    Competition_Group  Matches_Played  Matches_Scheduled  Players  Deliveries_Regulation                                                 Seasons
+                  IPL             367                371      381                  87673                            2022, 2023, 2024, 2025, 2026
+    Other T20 leagues              30                 30      172                   6973                                              2024, 2025
+                 T20I             470                482      709                 106315 2022, 2022/23, 2023, 2023/24, 2024, 2024/25, 2025, 2026
+Combined eligible T20             867                883      958                 200961 2022, 2022/23, 2023, 2023/24, 2024, 2024/25, 2025, 2026
+
+3. DETAILED ANOMALY AUDIT
+- Total ball_by_ball records: 200999
+- Super over deliveries excluded: 38 (Matches: [34429, 40725, 45512, 48027, 48029, 50359])
+- Regulation match deliveries retained: 200961
+- Scheduled matches: 883, Abandoned matches without balls: 16 (IDs: [np.int64(31281), np.int64(31284), np.int64(31288), np.int64(32610), np.int64(32612), np.int64(32622), np.int64(36210), np.int64(36564), np.int64(38797), np.int64(40761), np.int64(41502), np.int64(41503), np.int64(42030), np.int64(46008), np.int64(48513), np.int64(50189)])
+- Single-innings matches (rain/abandoned after Inn 1): 22
+- Matches with revised targets (DLS/shortened): 23
+- Matches with revised overs: 25
+- Unique players in ball_by_ball: 958
+- Players missing from competition_team_player_mapping: 0
+- Missing dismissal_player_id on runout: Row 127899 (Match 40709, Hardik Pandya striker, Tilak Varma non-striker)
+- Non-wicket rows with dismissed_player_id populated: 12 rows (flagged and corrected)
